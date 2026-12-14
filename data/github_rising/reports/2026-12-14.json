@@ -383,7 +383,7 @@
   "until": "2026-12-14T18:24:16+09:00",
   "window_days": 7
  },
- "notified": false,
+ "notified": true,
  "previous": "2026-12-07",
  "reserve": [
   {
