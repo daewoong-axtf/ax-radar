@@ -581,7 +581,7 @@
   {
    "capped": null,
    "category": "기타",
-   "caveat": "영상 제작 도구라 개발 용도는 렌더링 프레임워크 쪽이에요 (README)",
+   "caveat": "브라우저 Studio는 HeyGen 계정이 필요하고, 로컬 렌더링엔 FFmpeg가 필요해요 (README)",
    "change": "새로 진입",
    "created_at": "2026-03-10T01:51:06Z",
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -594,7 +594,7 @@
    "license": "Apache-2.0",
    "method": "snapshot",
    "name": "heygen-com/hyperframes",
-   "one_liner": "HTML로 영상을 만들고 에이전트로 편집하는 HeyGen의 오픈소스 영상 편집기",
+   "one_liner": "HTML로 영상을 만들고 에이전트가 편집하는 오픈소스 영상 프레임워크",
    "prev_rank": null,
    "rank": 15,
    "stargazers_count": 92773,
