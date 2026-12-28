@@ -707,7 +707,7 @@
   {
    "capped": null,
    "category": "스킬",
-   "caveat": "README 데모 영상은 스킬 이전에 만든 참고용 자료라고 밝혀요 (README)",
+   "caveat": "npm으로 깔 때는 ui-ux-pro-max-cli를 쓰세요. 예전 uipro-cli는 오래된 버전이라 쓰지 말라고 해요 (README)",
    "change": "새로 진입",
    "created_at": "2025-11-30T11:36:31Z",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
@@ -715,7 +715,7 @@
    "forks_count": 16832,
    "gain": 3990,
    "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "install": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill",
+   "install": "npm install -g ui-ux-pro-max-cli",
    "language": "Python",
    "license": "MIT",
    "method": "snapshot",

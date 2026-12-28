@@ -657,7 +657,7 @@
   {
    "capped": null,
    "category": "모델",
-   "caveat": "유료 고객 작업에는 상용 라이선스(Pro)가 필요해요. 음성 복제는 당사자 동의를 확인하세요 (README)",
+   "caveat": "기본 음성 모델 가중치는 비상업용(CC-BY-NC)이라 유료 작업 전에 모델별 라이선스를 확인하세요 (README)",
    "change": "새로 진입",
    "created_at": "2026-04-09T21:40:26Z",
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
